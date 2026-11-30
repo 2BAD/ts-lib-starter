@@ -186,8 +186,8 @@ importers:
   .:
     devDependencies:
       '@2bad/axiom':
-        specifier: 2.1.0
-        version: 2.1.0(oxlint@1.95.0)
+        specifier: 2.1.1
+        version: 2.1.1(oxlint@1.95.0)
       '@2bad/tsconfig':
         specifier: 4.0.0
         version: 4.0.0(typescript@7.0.2)
@@ -224,8 +224,8 @@ importers:
 
 packages:
 
-  '@2bad/axiom@2.1.0':
-    resolution: {integrity: sha512-xDGT8eBWgSONF7Z27twAw9oP1FIXaNhb5SM5j/UqT6w0S6vWleq/dRdYrnLtS8gkM2x6iDSTAB224wMMgpbplQ==}
+  '@2bad/axiom@2.1.1':
+    resolution: {integrity: sha512-P2AIcp3jVGJ0YDMVRFmWPsH24lamcqlomsOcf+Vthyo9qtN1p0uODip6q5iwlTzURPU/fyDXb+B6vfYGTjFaoA==}
     engines: {node: '>=24'}
     peerDependencies:
       oxlint: '>= 1.60'
@@ -1532,7 +1532,7 @@ packages:
 
 snapshots:
 
-  '@2bad/axiom@2.1.0(oxlint@1.95.0)':
+  '@2bad/axiom@2.1.1(oxlint@1.95.0)':
     dependencies:
       oxlint: 1.95.0
 
